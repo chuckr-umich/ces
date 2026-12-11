@@ -94,3 +94,370 @@ a.btn, a.btn:hover, .navbar a, .nav-tabs a {
 
 /* 06. Native cards and panels */
 .widget-content, .card {
+    background: var(--ces-white);
+    border: 1px solid var(--ces-border);
+    border-radius: var(--ces-radius);
+    box-shadow: var(--ces-shadow);
+}
+.widget-content { padding: 20px; }
+.widget-header {
+    background: var(--ces-white);
+    border: 1px solid var(--ces-border);
+    border-top: 4px solid var(--ces-maize);
+    border-radius: 8px 8px 0 0;
+}
+.widget-header h3 {
+    color: var(--ces-blue);
+    font-size: 18px;
+    font-weight: 700;
+}
+.card-header {
+    background: var(--ces-background);
+    color: var(--ces-blue);
+    border-bottom: 1px solid var(--ces-border);
+    border-left: 4px solid var(--ces-maize);
+    padding: 14px 20px;
+    font-weight: 600;
+}
+.card-header h1, .card-header h2, .card-header h3, .card-header h4 {
+    color: var(--ces-blue);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0;
+}
+.card-title { color: var(--ces-blue); font-weight: 600; }
+
+/* 07. Buttons */
+.btn-primary {
+    background: var(--ces-blue);
+    border-color: var(--ces-blue);
+    color: var(--ces-white);
+    border-radius: 5px;
+    text-shadow: none;
+    padding: 10px 24px;
+    min-width: 125px;
+    font-weight: 600;
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background: var(--ces-blue-hover);
+    border-color: var(--ces-blue-hover);
+    color: var(--ces-white);
+}
+.btn-primary:disabled, .btn-primary.disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+.btn-secondary, .btn-default {
+    background: var(--ces-white);
+    color: var(--ces-blue);
+    border: 1px solid #aebbc8;
+    border-radius: 5px;
+    font-weight: 600;
+    padding: 10px 20px;
+    text-shadow: none;
+}
+.btn-secondary:hover, .btn-default:hover {
+    background: var(--ces-info-bg);
+    border-color: var(--ces-blue);
+    color: var(--ces-blue);
+}
+
+/* 08. Navigation tabs */
+.nav-tabs {
+    background: var(--ces-background);
+    border-bottom: 2px solid var(--ces-maize);
+    padding: 6px 6px 0;
+    flex-wrap: wrap;
+}
+.nav-tabs .nav-link, .nav-tabs > li > a {
+    color: var(--ces-blue);
+    font-weight: 600;
+    padding: 12px 16px;
+    border: 1px solid transparent;
+    border-radius: 5px 5px 0 0;
+    text-decoration: none !important;
+}
+.nav-tabs .nav-link:hover, .nav-tabs > li > a:hover {
+    background: var(--ces-info-bg);
+    color: var(--ces-blue);
+}
+.nav-tabs .nav-link.active, .nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover, .nav-tabs > li.active > a:focus {
+    background: var(--ces-blue) !important;
+    color: var(--ces-white) !important;
+    border-color: var(--ces-blue) !important;
+    font-weight: 700;
+}
+
+/* 09. Page titles and custom section headings */
+.ces-page-title {
+    color: var(--ces-blue);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+.ces-page-title::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    background: var(--ces-maize);
+    margin-top: 12px;
+}
+.ces-section-heading {
+    background: var(--ces-background);
+    color: var(--ces-blue);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    border: 0;
+    border-left: 4px solid var(--ces-maize);
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin: 16px 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+legend {
+    background: transparent;
+    color: var(--ces-blue);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    border: 0;
+    padding: 0;
+    margin: 0 0 12px;
+    width: 100%;
+}
+
+/* 10. Form controls */
+.form-control {
+    background: var(--ces-white);
+    color: var(--ces-blue);
+    border: 1px solid #aebbc8;
+    border-radius: 5px;
+    min-height: 44px;
+    padding: 10px 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    box-shadow: none;
+}
+.form-control:focus {
+    background: var(--ces-white);
+    color: var(--ces-blue);
+    border-color: var(--ces-focus);
+    box-shadow: 0 0 0 3px rgba(25,103,163,.15);
+}
+textarea.form-control { min-height: 120px; resize: vertical; }
+select.form-control { min-height: 44px; }
+.form-control::placeholder { color: #687786; opacity: 1; }
+.form-control:disabled, .form-control[readonly] {
+    background: var(--ces-background);
+    color: var(--ces-muted);
+}
+.control-label, .form-group label, .form-label {
+    color: var(--ces-blue);
+    font-weight: 600;
+}
+.form-group { margin-bottom: 18px; }
+.form-text, .help-block { color: var(--ces-muted); font-size: 14px; }
+.form-check { margin-bottom: 10px; min-height: 26px; }
+.form-check-label, .form-group .form-check-label {
+    font-weight: 400;
+    cursor: pointer;
+}
+.form-check-input { cursor: pointer; }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--ces-blue); }
+
+/* 11. Native validation */
+.form-control.is-invalid { border-color: #dc3545; }
+.form-control.is-invalid:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 3px rgba(220,53,69,.15);
+}
+.invalid-feedback, .validation-summary-errors, .field-validation-error {
+    color: var(--ces-danger);
+    font-size: 14px;
+}
+
+/* 12. Store items */
+.itemTitle { color: var(--ces-blue); font-size: 1.1em; font-weight: 700; }
+
+/* 13. FAQ cards */
+.ces-faq h2 { color: var(--ces-blue); font-size: 22px; font-weight: 700; margin: 30px 0 16px; }
+.ces-faq-item {
+    background: var(--ces-background);
+    border: 1px solid var(--ces-border);
+    border-left: 4px solid var(--ces-maize);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+}
+.ces-faq-item h3 {
+    color: var(--ces-blue);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 6px;
+}
+.ces-faq-item p { color: #334155; font-size: 15px; line-height: 1.6; margin: 0; }
+
+/* 14. Conference schedule */
+.ces-schedule-day {
+    background: var(--ces-white);
+    border: 1px solid var(--ces-border);
+    border-radius: var(--ces-radius);
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+.ces-schedule-header {
+    background: var(--ces-blue);
+    color: var(--ces-white);
+    border-bottom: 4px solid var(--ces-maize);
+    padding: 20px 24px;
+}
+.ces-schedule-day-number {
+    color: var(--ces-maize);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+}
+.ces-schedule-header h2 { color: var(--ces-white); font-size: 24px; font-weight: 700; margin: 0 0 4px; }
+.ces-schedule-header p { color: var(--ces-border); font-size: 15px; margin: 0; }
+.ces-schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 0;
+}
+.ces-schedule-table th {
+    background: var(--ces-info-bg);
+    color: var(--ces-blue);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    text-align: left;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--ces-border);
+}
+.ces-schedule-table td {
+    padding: 16px 20px;
+    vertical-align: top;
+    border-bottom: 1px solid var(--ces-border);
+    overflow-wrap: break-word;
+}
+.ces-schedule-table th:first-child, .ces-schedule-table td:first-child {
+    width: 30%; font-weight: 600; color: var(--ces-blue);
+}
+.ces-schedule-table tbody tr:nth-child(even) { background: var(--ces-background); }
+.ces-schedule-table tbody tr:last-child td { border-bottom: 0; }
+.ces-schedule-location { display: block; color: var(--ces-muted); font-size: 14px; font-weight: 400; margin-top: 4px; }
+
+/* 15. Reusable components */
+.ces-accent { width: 64px; height: 4px; background: var(--ces-maize); margin: 12px 0 20px; }
+.ces-callout {
+    border: 1px solid var(--ces-border);
+    border-left: 4px solid var(--ces-blue);
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 20px;
+    background: var(--ces-info-bg);
+    color: var(--ces-blue);
+}
+.ces-callout h2, .ces-callout h3 { color: inherit; margin-top: 0; }
+.ces-callout p:last-child, .ces-callout ul:last-child { margin-bottom: 0; }
+.ces-callout-success {
+    background: var(--ces-success-bg);
+    border-color: #c8e2d0;
+    border-left-color: var(--ces-success);
+    color: #235d3a;
+}
+.ces-callout-warning {
+    background: var(--ces-warning-bg);
+    border-color: #f0dfa4;
+    border-left-color: var(--ces-maize);
+    color: var(--ces-warning-text);
+}
+.ces-callout-danger {
+    background: #fcebec;
+    border-color: #ebc2c2;
+    border-left-color: var(--ces-danger);
+    color: #842019;
+}
+.ces-info-card {
+    background: var(--ces-background);
+    border: 1px solid var(--ces-border);
+    border-radius: var(--ces-radius);
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+/* 16. Responsive images and content */
+.widget-content img, .card img, .ces-system-page img { max-width: 100%; height: auto; }
+.ces-system-page, .ces-form-intro, .ces-faq, .ces-contact,
+.ces-travel, .ces-schedule { overflow-wrap: break-word; }
+
+/* 17. Sidebar — native Iris container */
+#SideBarSection { min-width: 0; max-width: 100%; }
+#SideBarSection .card { width: 100%; }
+#SideBarSection img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+#SideBarSection .card-body > div + div { margin-top: 16px; }
+/* Expand branding to match both columns when links exist. */
+body:has(#SideBarSection a) .ces-header,
+body:has(#SideBarSection a) .ces-footer { width: 100%; max-width: 100%; }
+
+/* 18. Keyboard accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+    outline: 3px solid var(--ces-focus);
+    outline-offset: 3px;
+}
+.navbar a:focus-visible, .btn-primary:focus-visible {
+    outline: 3px solid var(--ces-maize);
+    outline-offset: 3px;
+}
+
+/* 19. Mobile */
+@media (max-width: 600px) {
+    .widget-content { padding: 12px; }
+    .ces-header, .ces-footer { width: 100%; max-width: 100%; left: 0; }
+    .navbar-brand { width: 38px; height: 28px; margin-right: 16px; }
+    .nav-tabs .nav-link, .nav-tabs > li > a { font-size: 14px; padding: 10px 12px; }
+    .ces-section-heading { font-size: 18px; padding: 10px 12px; }
+    legend, .form-control { font-size: 16px; }
+    .btn-primary { min-width: 110px; max-width: 100%; padding: 10px 16px; white-space: normal; }
+    .ces-faq-item { padding: 12px 16px; }
+    .ces-schedule-header { padding: 16px; }
+    .ces-schedule-header h2 { font-size: 20px; }
+    .ces-schedule-table th, .ces-schedule-table td { padding: 12px; font-size: 14px; }
+    .ces-schedule-table th:first-child, .ces-schedule-table td:first-child { width: 36%; }
+    .ces-schedule-location { font-size: 13px; }
+    .ces-callout, .ces-info-card { padding: 14px; }
+    .ces-page-title { font-size: 26px; }
+    .card-header { padding: 12px 16px; }
+    .card-header h1, .card-header h2, .card-header h3, .card-header h4 { font-size: 20px; }
+    #SideBarSection img { width: 160px; max-width: 100%; }
+}
+
+/* 20. Print */
+@media print {
+    html, body { background: #ffffff !important; color: #000000 !important; }
+    .navbar, .ces-header, .ces-footer { display: none !important; }
+    .widget-content, .card { box-shadow: none !important; border-radius: 0 !important; }
+    .ces-receipt { font-size: 11pt; color: #000000; }
+    .ces-receipt h1, .ces-receipt h2, .ces-receipt h3 { break-after: avoid; }
+    .ces-receipt a { color: #000000; text-decoration: none; }
+    tr { break-inside: avoid; }
+}
+/* End CES Michigan Modern v2.4 */
