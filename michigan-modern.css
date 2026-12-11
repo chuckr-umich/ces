@@ -1,0 +1,96 @@
+/* CES Michigan Modern v2.4 | December 2026 */
+
+/* 01. Palette */
+:root {
+    --ces-blue: #00274c;
+    --ces-maize: #ffcb05;
+    --ces-blue-hover: #00447a;
+    --ces-link: #005a9c;
+    --ces-background: #f4f6f8;
+    --ces-white: #ffffff;
+    --ces-border: #dce2e8;
+    --ces-muted: #526477;
+    --ces-info-bg: #eaf0f6;
+    --ces-success: #24764a;
+    --ces-success-bg: #eaf5ed;
+    --ces-warning-bg: #fff6da;
+    --ces-warning-text: #665000;
+    --ces-danger: #b42318;
+    --ces-focus: #1967a3;
+    --ces-radius: 8px;
+    --ces-shadow: 0 2px 8px rgba(0,39,76,.06);
+}
+
+/* 02. Global layout and typography */
+html, body {
+    background: var(--ces-background) !important;
+    background-image: none !important;
+}
+body {
+    color: var(--ces-blue);
+    font: 16px/1.6 Arial, Helvetica, sans-serif;
+}
+h1, h2, h3, h4, h5, h6 { color: var(--ces-blue); }
+.text-muted { color: var(--ces-muted) !important; }
+hr { border: 0; border-top: 1px solid var(--ces-border); }
+
+/* 03. Links */
+a { color: var(--ces-link); }
+a:hover { color: var(--ces-blue); }
+.widget-content a, .card a { text-decoration: underline; }
+a.btn, a.btn:hover, .navbar a, .nav-tabs a {
+    text-decoration: none !important;
+}
+
+/* 04. Navigation and Block M */
+.navbar, .navbar-dark, .navbar-inverse, .navbar.bg-dark {
+    background: var(--ces-blue) !important;
+}
+.navbar { border-bottom: 3px solid var(--ces-maize); }
+.navbar .nav-link, .navbar .navbar-nav > li > a {
+    color: var(--ces-white) !important;
+}
+.navbar .nav-link:hover, .navbar .navbar-nav > li > a:hover {
+    color: var(--ces-maize) !important;
+}
+.navbar .dropdown-menu {
+    background: var(--ces-white);
+    border: 1px solid var(--ces-border);
+    border-radius: 6px;
+    box-shadow: var(--ces-shadow);
+}
+.navbar .dropdown-menu a { color: var(--ces-blue) !important; }
+.navbar .dropdown-menu a:hover { background: var(--ces-info-bg); }
+.navbar-brand {
+    display: inline-block !important;
+    background: url("https://irisp2.blob.core.windows.net/public/umich/SharedLinks/block_m-hex.png") center / contain no-repeat;
+    width: 44px;
+    height: 32px;
+    flex-shrink: 0;
+    padding: 0;
+    margin-right: 24px;
+    font-size: 0 !important;
+    color: transparent !important;
+}
+
+/* 05. Custom header and footer */
+.ces-header, .ces-footer {
+    box-sizing: border-box;
+    max-width: 100%;
+    border-radius: var(--ces-radius);
+    overflow-wrap: break-word;
+}
+.ces-header {
+    width: calc(100% - 30px);
+    margin-bottom: 16px;
+}
+.ces-footer {
+    position: relative;
+    left: -15px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+.ces-footer a { overflow-wrap: anywhere; }
+
+/* 06. Native cards and panels */
+.widget-content, .card {
